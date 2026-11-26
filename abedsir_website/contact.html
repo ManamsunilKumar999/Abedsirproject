@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Inquiries - ABED sir</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Header / Navigation Bar -->
+    <header>
+        <nav class="nav-container">
+            <div class="logo">
+            <a href="index.html" class="logo-link">
+        <img
+            src="images/logo.jpeg"
+            alt="ABED Sir YouTube Channel Logo"
+            width="60"
+            height="60"
+            class="logo-img"
+        >
+        <div class="logo-text">
+            <span class="logo-main">ABEDSir</span>
+        </div>
+    </a>
+</div>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links-menu">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html" class="">About</a></li>
+                <li><a href="courses.html" class="">Courses</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="https://youtube.com/@abedsir?si=1Pwk8-sNoqPTd1iJ" target="_blank" class="nav-cta-btn">Youtube</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <div class="contact-layout">
+            
+            <!-- Left Column: Interactive Form wrapper -->
+            <div class="contact-form-wrapper">
+                <h3>Send an Academic Enquiry</h3>
+                
+                <!-- Dynamic feedback banner managed by script.js -->
+                <div class="alert-banner" id="formSuccessAlert"></div>
+                
+                <form id="academyContactForm">
+                    <div class="form-group">
+                        <label class="form-label" toggle="studentName">Your Full Name</label>
+                        <input type="text" id="studentName" class="form-input" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" toggle="studentEmail">Email Address</label>
+                        <input type="email" id="studentEmail" class="form-input" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Your Current Stream</label>
+                        <select id="courseSelect" class="form-select" required>
+                            <option value="" disabled selected>Select your current course</option>
+                            <option value="MBA / Post Graduation">MBA / Post Graduation</option>
+                            <option value="B.Ed Teacher Training">B.Ed Teacher Training</option>
+                            <option value="BBA Management">BBA Management</option>
+                            <option value="BCom / Commerce">BCom / Commerce</option>
+                            <option value="BSc / Science Frameworks">BSc / Science Frameworks</option>
+                            <option value="BA Humanities / BSW">BA Humanities / BSW</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" toggle="studentMessage">Message or Syllabus Question</label>
+                        <textarea id="studentMessage" class="form-textarea" rows="5" placeholder="How can Abed Sir assist your exam preparation?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit-btn">Submit Enquiry</button>
+                </form>
+            </div>
+
+            <!-- Right Column: Information & Prominent Social Links Grid -->
+            <div class="contact-info-panel">
+                <h3>Direct Connection Hub</h3>
+                <p style="color: var(--text-muted); margin-bottom: 2rem;">Have urgent academic updates or timetable concerns? Access official points of contact instantly across standard streams.</p>
+                
+                <div class="info-cards-stack">
+                    <div class="info-card">
+                        <div class="info-card-icon">📬</div>
+                        <div class="info-card-details">
+                            <h4>For Business Contact</h4>
+                            <p>abedsir@abedsir.com</p>
+                            <p>ataaknowledge2020@gmail.com</p>
+                            
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">📍</div>
+                        <div class="info-card-details">
+                            <h4>Operational Center</h4>
+                            <p>Hyderabad, Telangana, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Follow Our Secondary Channels</h3>
+                <div class="social-links-grid" style="margin-top: 1.25rem;">
+                    <a href="https://youtube.com/@abedsir?si=1Pwk8-sNoqPTd1iJ" target="_blank" class="social-tile yt-tile">
+                        YouTube Primary
+                    </a>
+                    <a href="https://youtube.com/@abedsir_inter?si=w-kxlZNI_wYyumWn" target="_blank" class="social-tile yt-tile">
+                        ABED Sir Intermediate 
+                    </a>
+                    <a href="https://youtube.com/@abedsirschool?si=3TfBueMoCU0Tgz01" target="_blank" class="social-tile yt-tile">
+                        ABED Sir School
+                    </a>
+                    
+                    <a href="https://youtube.com/@abedsirugdegree?si=ZSawhNeWV1A4nWO3" target="_blank" class="social-tile insta-tile">
+                        ABED Sir UG
+                    </a>
+                    <a href="https://youtube.com/@abedsirpg?si=7fq_0ysL1CvyVXR0" target="_blank" class="social-tile insta-tile">
+                        ABED Sir PG
+                    </a>
+                    <a href="https://www.instagram.com/abed_sir?igsh=MWtodzd3NnZhcjJ0ag==" target="_blank" class="social-tile insta-tile">
+                        Instagram Profile
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <!-- Global Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo-link">
+                    <img src="images/logo.jpeg" alt="ABED Sir Logo" class="footer-logo-img">
+                    <h3>ABED <span>sir</span></h3>
+                </a>
+                <p>Information is wealth. Providing structural guidelines, complete syllabus insights, and exam preparation masterclasses for university students.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home Dashboard</a></li>
+                    <li><a href="about.html">About the Instructor</a></li>
+                    <li><a href="courses.html">All Playlists & Courses</a></li>
+                    <li><a href="contact.html">Academic Inquiries</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Key Streams</h4>
+                <ul>
+                    <li><a href="https://youtube.com/playlist?list=PLvyHvoyaqBqL3grT92Zr0IIy0PBk4xnuj&si=iGjZokw-D7aDa7Mm">MBA Explanation Packs</a></li>
+                    <li><a href="https://youtube.com/playlist?list=PLvyHvoyaqBqKF6Ph28F-ZH_wk5jIPG1Cp&si=DjdjbZrIpsiKtTcs">B.Ed Professional Prep</a></li>
+                    <li><a href="https://youtube.com/playlist?list=PLvyHvoyaqBqIgFRIBl5LUCrWVo9hkPSuj&si=hT-8pSFCH-MDRdMz">Postgraduate  (PG)</a></li>
+                    <li><a href="https://youtube.com/@abedsir?si=1Pwk8-sNoqPTd1iJ" target="_blank">YouTube Live Hub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ABED sir Portfolio. All rights reserved across educational frameworks.</p>
+            <p>This website is developed by <a href="https://credencer.com/" target="_blank" rel="noopener noreferrer" class="developer-link">Credencer Technologies</a></p>
+            <p>Designed for excellence & student confidence.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
